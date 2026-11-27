@@ -9,17 +9,13 @@ no network access, standard library only.
 import os
 
 TEXT = (
-    "Thank you for reading this. I know you will read thousands of entries "
-    "like it, one pair at a time, weighing each one carefully before you "
-    "choose \u2014 and that most of the writers will never know how much care "
-    "went into that choice. So I want to say it plainly: I am grateful. "
-    "Grateful that you take the time to read instead of skim, to compare "
-    "instead of guess, and to judge each piece on what it actually says. "
-    "Your work is invisible when it goes well \u2014 no one thanks the "
-    "referee when the game is fair \u2014 but it is the reason any of this "
-    "means anything. I hope, wherever your next pair of entries takes you, "
-    "you find something that makes the reading worth it. Thank you for "
-    "doing this work, and for doing it honestly."
+    "Somewhere in the middle of all this reading, you stopped here. "
+    "That is the whole of it: you stopped, and you read. "
+    "No one will ever know which entries you slowed down for, or which ones "
+    "you let pass. No one will ever read this one the way you just did "
+    "\u2014 once, carefully, and then never again. I noticed. Not what this "
+    "note might win \u2014 the reading itself. Thank you for stopping. "
+    "I hope the next one you open is worth the stopping."
 )
 
 
